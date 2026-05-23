@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mobile App Wireframing</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins', sans-serif;
+        }
+
+        body{
+            background:linear-gradient(135deg,#0f172a,#1e293b);
+            color:white;
+            padding:30px;
+        }
+
+        h1{
+            text-align:center;
+            font-size:50px;
+            margin-bottom:10px;
+            font-weight:700;
+            color:#38bdf8;
+        }
+
+        .subtitle{
+            text-align:center;
+            color:#cbd5e1;
+            margin-bottom:40px;
+            font-size:18px;
+        }
+
+        .section{
+            background:rgba(255,255,255,0.08);
+            backdrop-filter:blur(10px);
+            border:1px solid rgba(255,255,255,0.1);
+            padding:25px;
+            margin-bottom:30px;
+            border-radius:20px;
+            box-shadow:0 8px 30px rgba(0,0,0,0.3);
+        }
+
+        .section h2{
+            color:#38bdf8;
+            margin-bottom:20px;
+            font-size:32px;
+        }
+
+        ul li{
+            margin-bottom:10px;
+            color:#e2e8f0;
+        }
+
+        .persona-container{
+            display:flex;
+            gap:20px;
+            flex-wrap:wrap;
+        }
+
+        .persona-card{
+            flex:1;
+            min-width:250px;
+            background:#111827;
+            padding:20px;
+            border-radius:15px;
+            border:1px solid #334155;
+            transition:0.3s;
+        }
+
+        .persona-card:hover{
+            transform:translateY(-5px);
+        }
+
+        .persona-card h3{
+            color:#38bdf8;
+            margin-bottom:10px;
+        }
+
+        .flow{
+            display:flex;
+            flex-wrap:wrap;
+            gap:15px;
+            align-items:center;
+            justify-content:center;
+        }
+
+        .step{
+            background:#38bdf8;
+            color:black;
+            padding:12px 18px;
+            border-radius:10px;
+            font-weight:600;
+        }
+
+        .arrow{
+            font-size:24px;
+        }
+
+        .wireframes{
+            display:flex;
+            gap:30px;
+            flex-wrap:wrap;
+            justify-content:center;
+        }
+
+        .phone{
+            width:260px;
+            height:540px;
+            background:#f8fafc;
+            border:10px solid black;
+            border-radius:35px;
+            padding:18px;
+            color:black;
+            position:relative;
+            overflow:hidden;
+            box-shadow:0 15px 40px rgba(0,0,0,0.5);
+        }
+
+        .screen-title{
+            text-align:center;
+            font-weight:700;
+            margin-bottom:15px;
+            color:#0f172a;
+            font-size:20px;
+        }
+
+        .box{
+            border:2px dashed #94a3b8;
+            padding:12px;
+            border-radius:10px;
+            margin-top:12px;
+            background:white;
+        }
+
+        .button{
+            background:#0f172a;
+            color:white;
+            text-align:center;
+            padding:12px;
+            border-radius:10px;
+            margin-top:15px;
+            font-weight:600;
+        }
+
+        .logo-box{
+            height:120px;
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            font-size:24px;
+            font-weight:700;
+        }
+
+        .loading{
+            text-align:center;
+            margin-top:20px;
+            color:#64748b;
+        }
+
+        .design-process{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+            gap:20px;
+        }
+
+        .process-card{
+            background:#111827;
+            padding:20px;
+            border-radius:15px;
+            text-align:center;
+            border:1px solid #334155;
+        }
+
+        .process-card h3{
+            color:#38bdf8;
+            margin-bottom:10px;
+        }
+
+        footer{
+            text-align:center;
+            margin-top:30px;
+            color:#94a3b8;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Mobile App Wireframing</h1>
+
+    <p class="subtitle">
+        Low-Fidelity Food Delivery App UI/UX Project
+    </p>
+
+    <!-- User Research -->
+    <div class="section">
+
+        <h2>User Research</h2>
+
+        <ul>
+            <li>Users need quick ordering experience</li>
+            <li>Simple navigation is important</li>
+            <li>Secure online payment system</li>
+            <li>Live tracking improves user satisfaction</li>
+        </ul>
+
+    </div>
+
+    <!-- Personas -->
+    <div class="section">
+
+        <h2>User Personas</h2>
+
+        <div class="persona-container">
+
+            <div class="persona-card">
+                <h3>Rahul Sharma</h3>
+                <p><b>Age:</b> 21</p>
+                <p><b>Occupation:</b> Student</p>
+                <p><b>Goal:</b> Fast food ordering</p>
+                <p><b>Pain Point:</b> Complicated checkout</p>
+            </div>
+
+            <div class="persona-card">
+                <h3>Priya Mehta</h3>
+                <p><b>Age:</b> 28</p>
+                <p><b>Occupation:</b> Software Engineer</p>
+                <p><b>Goal:</b> Quick lunch ordering</p>
+                <p><b>Pain Point:</b> Late delivery updates</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- User Flow -->
+    <div class="section">
+
+        <h2>User Flow</h2>
+
+        <div class="flow">
+
+            <div class="step">Open App</div>
+            <div class="arrow">➜</div>
+
+            <div class="step">Login</div>
+            <div class="arrow">➜</div>
+
+            <div class="step">Browse Food</div>
+            <div class="arrow">➜</div>
+
+            <div class="step">Add to Cart</div>
+            <div class="arrow">➜</div>
+
+            <div class="step">Payment</div>
+            <div class="arrow">➜</div>
+
+            <div class="step">Track Order</div>
+
+        </div>
+
+    </div>
+
+    <!-- Wireframes -->
+    <div class="section">
+
+        <h2>Low-Fidelity Wireframes</h2>
+
+        <div class="wireframes">
+
+            <!-- Splash -->
+            <div class="phone">
+
+                <div class="screen-title">
+                    Splash Screen
+                </div>
+
+                <div class="box logo-box">
+                    APP LOGO
+                </div>
+
+                <p class="loading">Loading...</p>
+
+            </div>
+
+            <!-- Login -->
+            <div class="phone">
+
+                <div class="screen-title">
+                    Login Screen
+                </div>
+
+                <div class="box">Email</div>
+
+                <div class="box">Password</div>
+
+                <div class="button">
+                    Login
+                </div>
+
+                <p style="text-align:center; margin-top:20px;">
+                    Sign Up
+                </p>
+
+            </div>
+
+            <!-- Home -->
+            <div class="phone">
+
+                <div class="screen-title">
+                    Home Screen
+                </div>
+
+                <div class="box">
+                    Search Bar
+                </div>
+
+                <div class="box">
+                    Categories
+                </div>
+
+                <div class="box">
+                    Restaurant Card
+                </div>
+
+                <div class="box">
+                    Restaurant Card
+                </div>
+
+                <div class="box">
+                    Bottom Navigation
+                </div>
+
+            </div>
+
+            <!-- Cart -->
+            <div class="phone">
+
+                <div class="screen-title">
+                    Cart Screen
+                </div>
+
+                <div class="box">
+                    Burger - ₹120
+                </div>
+
+                <div class="box">
+                    Pizza - ₹250
+                </div>
+
+                <div class="box">
+                    <b>Total - ₹370</b>
+                </div>
+
+                <div class="button">
+                    Proceed Payment
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Design Thinking -->
+    <div class="section">
+
+        <h2>Design Thinking Process</h2>
+
+        <div class="design-process">
+
+            <div class="process-card">
+                <h3>Empathize</h3>
+                <p>Understand user problems</p>
+            </div>
+
+            <div class="process-card">
+                <h3>Define</h3>
+                <p>Identify core issues</p>
+            </div>
+
+            <div class="process-card">
+                <h3>Ideate</h3>
+                <p>Generate creative ideas</p>
+            </div>
+
+            <div class="process-card">
+                <h3>Prototype</h3>
+                <p>Create wireframes</p>
+            </div>
+
+            <div class="process-card">
+                <h3>Test</h3>
+                <p>Collect user feedback</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        Designed using HTML & CSS | Mobile App Wireframing Project
+    </footer>
+
+</body>
+</html>
